@@ -1,34 +1,27 @@
-import { Inter } from 'next/font/google';
-import './globals.css';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import "./globals.css";
+import { Inter } from "next/font/google";
 
-const inter = Inter({ subsets: ['latin'] });
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: 'Sysral - Modern Digital Solutions',
-  description: 'Professional and scalable digital solutions for your business',
-  keywords: ['sysral', 'digital solutions', 'web development', 'professional'],
-  authors: [{ name: 'Sysral' }],
-  creator: 'Sysral',
-  publisher: 'Sysral',
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
+  title: "Sysral — Software Studio for Web, Mobile & Backend",
+  description:
+    "Sysral is a three-person software studio building modern web, mobile, and backend systems using Next.js, Flutter, and Python.",
+  metadataBase: new URL("https://sysral.com"),
+  openGraph: {
+    title: "Sysral — Software Studio",
+    description:
+      "Modern web, mobile and backend solutions with Next.js, Flutter & Python.",
+    url: "https://sysral.com",
+    siteName: "Sysral",
+    type: "website",
   },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} antialiased bg-white text-gray-900`}>
-        <div className="flex min-h-screen flex-col">
-          <Navbar />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </div>
-      </body>
+    <html lang="en">
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }
