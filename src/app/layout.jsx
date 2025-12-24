@@ -4,12 +4,12 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Sysral — Software Studio for Web, Mobile & Backend",
+  title: "Sysral — Software for Web, Mobile & Backend",
   description:
-    "Sysral is a three-person software studio building modern web, mobile, and backend systems using Next.js, Flutter, and Python.",
+    "Sysral is a three-person software building modern web, mobile, and backend systems using Next.js, Flutter, and Python.",
   metadataBase: new URL("https://sysral.com"),
   openGraph: {
-    title: "Sysral — Software Studio",
+    title: "Sysral — Software",
     description:
       "Modern web, mobile and backend solutions with Next.js, Flutter & Python.",
     url: "https://sysral.com",

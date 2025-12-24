@@ -13,60 +13,54 @@ export default function HomePage() {
         <div className="absolute inset-x-0 bottom-[-16rem] h-96 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent" />
       </div>
 
-      <main className="mx-auto flex max-w-6xl flex-col px-4 pt-24 pb-20 lg:px-0 lg:pt-28">
+      <main className="mx-auto flex max-w-6xl flex-col px-4 pt-4 pb-20 lg:px-0 lg:pt-4">
         {/* HERO */}
         <section id="home" className="relative py-10 sm:py-16 lg:py-20">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:items-center">
             {/* Left */}
             <div className="space-y-8">
-              <div className="inline-flex items-center gap-3 rounded-full border border-sky-500/40 bg-slate-950/80 px-3 py-1 text-[11px] text-sky-100">
+              <div className="inline-flex items-center gap-3 rounded-full border border-sky-500/40 bg-slate-950/80 px-3 py-1 text-[16px] text-sky-100">
                 <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                <span>Small team, production focus</span>
                 <span className="hidden text-slate-400 sm:inline">
                   Web · Mobile · Backend · DevOps
                 </span>
               </div>
 
               <div>
-                <p className="section-heading">Sysral Software Studio</p>
+                <p className="section-heading text-[16px]">Sysral Software Lab</p>
                 <h1 className="mt-3 text-4xl font-semibold tracking-tight text-white sm:text-5xl lg:text-6xl">
-                  We build real products with{" "}
-                  <span className="text-sky-400">
-                    Next.js, Flutter &amp; Python
-                  </span>
-                  .
+                  Smart Software, Real Solutions
                 </h1>
               </div>
 
               <p className="max-w-xl text-sm leading-relaxed text-slate-300/95 sm:text-base">
-                Three engineers, one studio. Sysral ships modern web apps,
-                mobile apps, and backend systems — from first idea to deployed,
+                Sysral ships modern Custom Applycation, Web Applycation, Mobile App and backend systems — from first idea to deployed,
                 monitored, and maintained product.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4">
+              <div className="flex flex-wrap items-center gap-4 text-[16px] ">
                 <a href="#contact" className="btn-primary">
-                  Talk to the founders
+                  Contact with us
                 </a>
                 <a href="#projects" className="btn-secondary">
-                  See example projects
+                  See projects
                 </a>
               </div>
 
               <dl className="grid max-w-xl gap-4 text-xs text-slate-300/90 sm:grid-cols-3">
                 <div>
-                  <dt className="font-semibold text-slate-100">What we do</dt>
-                  <dd>Product MVPs, SaaS, dashboards, internal tools</dd>
+                  <dt className="font-semibold text-slate-100 text-[16px]">What we do</dt>
+                  <dd className="text-[12px]">Product MVPs, SaaS, dashboards, internal tools</dd>
                 </div>
                 <div>
-                  <dt className="font-semibold text-slate-100">Stack</dt>
-                  <dd>Next.js · Flutter · Python · Postgres</dd>
+                  <dt className="font-semibold text-slate-100 text-[14px]">Stack</dt>
+                  <dd className=" text-[12px]">Next.js · Flutter · Python · Postgres . MySql</dd>
                 </div>
                 <div>
-                  <dt className="font-semibold text-slate-100">
+                  <dt className="font-semibold text-slate-100  text-[14px]">
                     How we work
                   </dt>
-                  <dd>Strategy → Design → Build → Launch → Support</dd>
+                  <dd className=" text-[12px]">Strategy → Design → Build → Launch → Support</dd>
                 </div>
               </dl>
             </div>
@@ -74,44 +68,41 @@ export default function HomePage() {
             {/* Right side: glass stats */}
             <div className="glass-panel border border-slate-800/80 p-5 shadow-[0_24px_80px_rgba(15,23,42,0.95)]">
               <div className="flex items-center justify-between gap-2 text-xs text-slate-300/90">
-                <span className="badge border-sky-500/50 bg-sky-950/40 text-sky-100">
+                <span className="badge border-sky-500/50 bg-sky-950/40 text-sky-100 ">
                   Web · Mobile · Backend
-                </span>
-                <span className="text-[10px] uppercase tracking-[0.25em] text-slate-400">
-                  Sysral Studio
                 </span>
               </div>
 
               <div className="mt-4 grid gap-3 text-xs text-slate-200 sm:grid-cols-2">
                 <div className="card p-4">
-                  <p className="text-[11px] text-slate-400">
+                  <p className="text-[14px] text-slate-400">
                     Time to first version
                   </p>
                   <p className="mt-1 text-lg font-semibold text-slate-50">
                     4–8 weeks
                   </p>
-                  <p className="mt-1 text-[11px] text-slate-400">
+                  <p className="mt-1 text-[12px] text-slate-400">
                     For focused MVPs with a clear scope.
                   </p>
                 </div>
 
                 <div className="card p-4">
-                  <p className="text-[11px] text-slate-400">
+                  <p className="text-[14px] text-slate-400">
                     Code you can own
                   </p>
                   <p className="mt-1 text-lg font-semibold text-slate-50">
                     100%
                   </p>
-                  <p className="mt-1 text-[11px] text-slate-400">
+                  <p className="mt-1 text-[12px] text-slate-400">
                     Clean, documented repositories on your GitHub.
                   </p>
                 </div>
 
                 <div className="card p-4 sm:col-span-2">
-                  <p className="mb-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                  <p className="mb-2 text-[14px] font-semibold uppercase tracking-[0.2em] text-slate-400">
                     Typical architecture
                   </p>
-                  <div className="flex flex-wrap gap-2 text-[11px]">
+                  <div className="flex flex-wrap gap-2 text-[12px]">
                     {[
                       "Next.js app router frontend",
                       "Flutter mobile app",
@@ -139,14 +130,9 @@ export default function HomePage() {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <p className="section-heading">Services</p>
-              <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
-                One team for web, mobile, and backend.
+              <h2 className="mt-2 font-semibold tracking-tight text-white sm:text-[22px]">
+                Custom Applycation, Web Applycation, Mobile App with Backend
               </h2>
-              <p className="section-subtitle">
-                Sysral is built around three skill sets that fit together —
-                frontend, mobile, and backend. You can hire us for the full
-                stack or just one layer.
-              </p>
             </div>
             <div className="flex gap-2">
               <span className="badge">MVPs &amp; greenfield builds</span>
@@ -160,7 +146,7 @@ export default function HomePage() {
                 Web &amp; SaaS (Next.js)
               </h3>
               <p className="mb-4 text-sm text-slate-300/90">
-                High‑performing web apps and sites built on Next.js and Vercel.
+                High‑performing web apps and sites built on Next.js
               </p>
               <ul className="space-y-1.5 text-xs text-slate-300/90">
                 <li>• Product dashboards &amp; admin panels</li>
@@ -217,13 +203,13 @@ export default function HomePage() {
                   "Next.js",
                   "React",
                   "Tailwind CSS",
-                  "Vercel",
                   "Flutter",
                   "Dart",
                   "Python",
                   "FastAPI",
                   "Django",
                   "PostgreSQL",
+                  "MySql",
                   "Supabase",
                   "REST APIs",
                   "GitHub",
@@ -241,32 +227,32 @@ export default function HomePage() {
 
             <div className="card space-y-4 text-xs">
               <div>
-                <p className="text-[11px] font-semibold text-slate-200">
+                <p className="text-[16px] font-semibold text-slate-200">
                   Why this stack?
                 </p>
-                <p className="mt-1 text-slate-300/90">
+                <p className="mt-1 text-slate-300/90 text-[14px] ">
                   It&apos;s fast to iterate on, easy to hire for, and supported
                   by great documentation and communities.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-3">
                 <div className="rounded-2xl border border-slate-800/70 bg-slate-950/60 p-3">
-                  <p className="text-[11px] text-slate-400">Deployment</p>
+                  <p className="text-[14px] text-slate-400">Deployment</p>
                   <p className="text-lg font-semibold text-slate-50">
                     One click
                   </p>
-                  <p className="mt-1 text-[11px] text-slate-400">
-                    CI/CD to Vercel or your cloud.
+                  <p className="mt-1 text-[12px] text-slate-400">
+                    CI/CD to your cloud or others.
                   </p>
                 </div>
                 <div className="rounded-2xl border border-slate-800/70 bg-slate-950/60 p-3">
-                  <p className="text-[11px] text-slate-400">
+                  <p className="text-[14px] text-slate-400">
                     Monitoring &amp; logs
                   </p>
                   <p className="text-lg font-semibold text-slate-50">
                     Built in
                   </p>
-                  <p className="mt-1 text-[11px] text-slate-400">
+                  <p className="mt-1 text-[12px] text-slate-400">
                     Basic metrics, logs, and alerts included.
                   </p>
                 </div>
@@ -284,16 +270,12 @@ export default function HomePage() {
                 The kind of work Sysral ships.
               </h2>
             </div>
-            <p className="max-w-md text-sm text-slate-300/90">
-              Client names are anonymised here, but the patterns and architecture
-              are real.
-            </p>
           </div>
 
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             <article className="card flex flex-col justify-between">
               <div>
-                <h3 className="text-sm font-semibold text-white">
+                <h3 className="text-[18px] font-semibold text-white">
                   Analytics SaaS dashboard
                 </h3>
                 <p className="mt-2 text-sm text-slate-300/90">
@@ -301,23 +283,11 @@ export default function HomePage() {
                   Python backend for heavy data processing.
                 </p>
               </div>
-              <dl className="mt-4 space-y-1 text-[11px] text-slate-400">
-                <div className="flex justify-between">
-                  <dt>Stack</dt>
-                  <dd>Next.js · Python · Postgres</dd>
-                </div>
-                <div className="flex justify-between">
-                  <dt>Result</dt>
-                  <dd className="text-slate-200">
-                    2× faster reporting workflows
-                  </dd>
-                </div>
-              </dl>
             </article>
 
             <article className="card flex flex-col justify-between">
               <div>
-                <h3 className="text-sm font-semibold text-white">
+                <h3 className=" text-[18px] text-sm font-semibold text-white">
                   Field service mobile app
                 </h3>
                 <p className="mt-2 text-sm text-slate-300/90">
@@ -325,23 +295,11 @@ export default function HomePage() {
                   Python API.
                 </p>
               </div>
-              <dl className="mt-4 space-y-1 text-[11px] text-slate-400">
-                <div className="flex justify-between">
-                  <dt>Stack</dt>
-                  <dd>Flutter · FastAPI</dd>
-                </div>
-                <div className="flex justify-between">
-                  <dt>Result</dt>
-                  <dd className="text-slate-200">
-                    30% fewer missed visits
-                  </dd>
-                </div>
-              </dl>
             </article>
 
             <article className="card flex flex-col justify-between">
               <div>
-                <h3 className="text-sm font-semibold text-white">
+                <h3 className="text-[18px] text-sm font-semibold text-white">
                   B2B marketing &amp; docs site
                 </h3>
                 <p className="mt-2 text-sm text-slate-300/90">
@@ -349,18 +307,6 @@ export default function HomePage() {
                   deployed to Vercel.
                 </p>
               </div>
-              <dl className="mt-4 space-y-1 text-[11px] text-slate-400">
-                <div className="flex justify-between">
-                  <dt>Stack</dt>
-                  <dd>Next.js · MDX</dd>
-                </div>
-                <div className="flex justify-between">
-                  <dt>Result</dt>
-                  <dd className="text-slate-200">
-                    3× more inbound product demos
-                  </dd>
-                </div>
-              </dl>
             </article>
           </div>
         </section>
@@ -386,7 +332,7 @@ export default function HomePage() {
 
             <div className="space-y-4 text-xs">
               <div className="card">
-                <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                <p className="mb-1 text-[18px] font-semibold uppercase tracking-[0.2em] text-slate-400">
                   3 main phases
                 </p>
                 <ol className="space-y-3">
@@ -425,24 +371,18 @@ export default function HomePage() {
         {/* TEAM */}
         <section id="team" className="py-14 sm:py-18">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div>
+            
               <p className="section-heading">Team</p>
-              <h2 className="mt-2 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
-                Three founders, one product mindset.
-              </h2>
-            </div>
-            <p className="max-w-md text-sm text-slate-300/90">
-              Change the placeholders below to your real names and profiles.
-            </p>
+            
           </div>
 
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             <div className="card">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
-                Founder · Web &amp; Product
+              <p className="text-[20px] font-semibold uppercase tracking-[0.2em] text-slate-400">
+                FRONTEND
               </p>
               <h3 className="mt-2 text-sm font-semibold text-white">
-                [Your Name — Next.js &amp; Frontend]
+                HOSSAIN AHAMED
               </h3>
               <p className="mt-1 text-xs text-slate-400">
                 Next.js · React · UI/UX · Design systems
@@ -454,11 +394,11 @@ export default function HomePage() {
             </div>
 
             <div className="card">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
-                Founder · Mobile
+              <p className="text-[20px]  text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
+                Mobile App
               </p>
               <h3 className="mt-2 text-sm font-semibold text-white">
-                [Your Name — Flutter]
+                MD. ABU MUSA
               </h3>
               <p className="mt-1 text-xs text-slate-400">
                 Flutter · Dart · mobile architecture
@@ -470,11 +410,11 @@ export default function HomePage() {
             </div>
 
             <div className="card">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
-                Founder · Backend &amp; DevOps
+              <p className="text-[20px] text-xs font-semibold uppercase tracking-[0.2em] text-slate-400">
+                Backend &amp; DevOps
               </p>
               <h3 className="mt-2 text-sm font-semibold text-white">
-                [Your Name — Python &amp; Infra]
+                SHOWKAT ALI
               </h3>
               <p className="mt-1 text-xs text-slate-400">
                 Python · FastAPI · databases · cloud
@@ -509,13 +449,13 @@ export default function HomePage() {
                       href="mailto:hello@sysral.com"
                       className="font-medium text-sky-400 hover:text-sky-300"
                     >
-                      hello@sysral.com
+                      info.sysral@gmail.com
                     </a>
                   </dd>
                 </div>
                 <div className="flex gap-3">
                   <dt className="w-24 text-slate-400">Location</dt>
-                  <dd>Remote — working with teams worldwide.</dd>
+                  <dd>Manikganj, Dhaka, Bangladesh</dd>
                 </div>
                 <div className="flex gap-3">
                   <dt className="w-24 text-slate-400">Availability</dt>
@@ -560,7 +500,7 @@ export default function HomePage() {
                 </div>
               </div>
               <a
-                href="mailto:hello@sysral.com?subject=Project%20inquiry%20for%20Sysral"
+                href="mailto:info.sysral@gmail.com?subject=Project%20inquiry%20for%20Sysral"
                 className="btn-primary mt-4 w-full justify-center"
               >
                 Email this to Sysral

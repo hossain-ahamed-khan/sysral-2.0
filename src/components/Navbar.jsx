@@ -3,6 +3,7 @@
 import { useState } from "react";
 
 const navLinks = [
+  { href: "#home", label: "Home" },
   { href: "#services", label: "Services" },
   { href: "#stack", label: "Stack" },
   { href: "#projects", label: "Projects" },
@@ -28,7 +29,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop nav */}
-        <div className="hidden items-center gap-8 text-xs font-medium text-slate-300/90 md:flex">
+        <div className="hidden items-center gap-8 text-[18px] font-medium text-slate-300/90 md:flex">
           {navLinks.map((link) => (
             <a
               key={link.href}

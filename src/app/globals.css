@@ -23,7 +23,7 @@ section {
 /* ---- Reusable utility classes ---- */
 
 .section-heading {
-  @apply text-xs font-semibold uppercase tracking-[0.3em] text-sky-400;
+  @apply text-base font-semibold uppercase tracking-[0.3em] text-sky-400 text-[30px];
 }
 
 .section-subtitle {
@@ -31,11 +31,11 @@ section {
 }
 
 .btn-primary {
-  @apply inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-400 hover:shadow-sky-400/40;
+  @apply inline-flex items-center justify-center rounded-full bg-sky-500 px-5 py-2.5 text-[18px] font-semibold text-white shadow-lg shadow-sky-500/25 transition hover:bg-sky-400 hover:shadow-sky-400/40;
 }
 
 .btn-secondary {
-  @apply inline-flex items-center justify-center rounded-full bg-slate-900/70 px-5 py-2.5 text-sm font-semibold text-slate-100 border border-slate-700 transition hover:border-slate-500 hover:bg-slate-900;
+  @apply inline-flex items-center justify-center rounded-full bg-slate-900/70 px-5 py-2.5 text-[18px] font-semibold text-slate-100 border border-slate-700 transition hover:border-slate-500 hover:bg-slate-900;
 }
 
 .btn-ghost {
@@ -43,7 +43,7 @@ section {
 }
 
 .badge {
-  @apply inline-flex items-center rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1 text-[11px] font-medium text-slate-200;
+  @apply inline-flex items-center rounded-full border border-slate-700 bg-slate-900/70 px-3 py-1 text-[16px] font-medium text-slate-200;
 }
 
 .card {
