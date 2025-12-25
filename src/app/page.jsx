@@ -34,7 +34,7 @@ export default function HomePage() {
               </div>
 
               <p className="max-w-xl text-sm leading-relaxed text-slate-300/95 sm:text-base">
-                Sysral ships modern Custom Applycation, Web Applycation, Mobile App and backend systems — from first idea to deployed,
+                Sysral ships modern Custom Application, Web Application, Mobile App and backend systems — from first idea to deployed,
                 monitored, and maintained product.
               </p>
 
@@ -106,9 +106,9 @@ export default function HomePage() {
                     {[
                       "Next.js app router frontend",
                       "Flutter mobile app",
-                      "Python FastAPI backend",
-                      "PostgreSQL database",
-                      "Vercel / cloud deploy",
+                      "Python REST_API/FastAPI backend",
+                      "MySwl/PostgreSQL database",
+                      "Cloud deploy",
                       "CI/CD and monitoring",
                     ].map((item) => (
                       <span
@@ -131,7 +131,7 @@ export default function HomePage() {
             <div>
               <p className="section-heading">Services</p>
               <h2 className="mt-2 font-semibold tracking-tight text-white sm:text-[22px]">
-                Custom Applycation, Web Applycation, Mobile App with Backend
+                Custom Application, Web Application, Mobile App with Backend
               </h2>
             </div>
             <div className="flex gap-2">
@@ -206,12 +206,12 @@ export default function HomePage() {
                   "Flutter",
                   "Dart",
                   "Python",
+                  "REST APIs",
                   "FastAPI",
                   "Django",
                   "PostgreSQL",
                   "MySql",
                   "Supabase",
-                  "REST APIs",
                   "GitHub",
                   "CI/CD",
                 ].map((item) => (
@@ -304,7 +304,7 @@ export default function HomePage() {
                 </h3>
                 <p className="mt-2 text-sm text-slate-300/90">
                   Fast marketing site + documentation hub built on Next.js and
-                  deployed to Vercel.
+                  deployed.
                 </p>
               </div>
             </article>
@@ -424,6 +424,43 @@ export default function HomePage() {
                 to maintain.
               </p>
             </div>
+
+              {/* UI / Product Design */}
+  <div className="card">
+    <p className="text-[20px]  font-semibold uppercase tracking-[0.2em] text-slate-400">
+      UI / UX DESIGN
+    </p>
+    <h3 className="mt-2 text-sm font-semibold text-white">
+      {/* ekhane designer er naam boshabe */}
+      SWEET
+    </h3>
+    <p className="mt-1 text-xs text-slate-400">
+      Figma · UI/UX · prototypes · design systems
+    </p>
+    <p className="mt-3 text-sm text-slate-300/90">
+      Crafts clear, modern interfaces and design systems that match your brand
+      and make the product easy to use.
+    </p>
+  </div>
+
+   {/* Marketing / Growth */}
+  <div className="card">
+    <p className="text-[20px]  font-semibold uppercase tracking-[0.2em] text-slate-400">
+      MARKETING &amp; GROWTH
+    </p>
+    <h3 className="mt-2 text-sm font-semibold text-white">
+      {/* ekhane marketing er naam boshabe */}
+      SELIM
+    </h3>
+    <p className="mt-1 text-xs text-slate-400">
+      Content · campaigns · analytics · SEO
+    </p>
+    <p className="mt-3 text-sm text-slate-300/90">
+      Helps position Sysral and client products, plans campaigns, and tracks
+      results so launches actually reach the right people.
+    </p>
+  </div>
+            
           </div>
         </section>
 
